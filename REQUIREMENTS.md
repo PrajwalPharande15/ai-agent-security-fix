@@ -23,4 +23,4 @@
 
 ## How I checked Bob's work
 
-- Write this part last: what you checked in Bob's plan, which changes you said no to, and what the tests said.
+- I checked that Bob's plan covered what the assistant may read, what it may do on its own, what needs a person's approval, and which text is untrusted. I rejected a command that would have run tests, started the web page and committed all files in one step, because I wanted to check the results before committing. The tests then showed 9 passed.
